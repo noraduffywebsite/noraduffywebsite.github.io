@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: rgb(255, 255, 255);
+  color: #18181b;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 16px;
+  line-height: 1.6;
+}
+
+.container {
+  width: 100%;
+  max-width: 560px;
+  background-color: whitesmoke;
+  border: 1px solid #18181b;
+  border-radius: 5px;
+  text-align: left;
+}
+
+.sheet-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 20px;
+  border-bottom: 1px solid #e2e0d8;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  color: #52525b;
+}
+
+.sheet-body {
+  padding: 28px 24px 24px;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: 280px; /* or aspect-ratio: 16 / 10; */
+  margin: 0 0 22px;
+  border-radius: 5px;
+  object-fit: cover;
+  object-position: center center;
+  border: 1px solid #18181b;
+}
+
+h1 {
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: #18181b;
+  margin-bottom: 4px;
+}
+
+h2 {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: #52525b;
+  margin-bottom: 18px;
+}
+
+.bio {
+  font-size: 0.98rem;
+  max-width: 100%;
+ 
+  color: #3f3f46;
+}
+
+.links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 16px 20px;
+  border-top: 1px solid black;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.links a {
+  color: blue;
+  text-decoration: none;
+  border-bottom: 1px solid #18181b;
+  padding-bottom: 1px;
+  transition: opacity 0.2s ease;
+}
+
+.links a:hover {
+  opacity: 0.6;
+}
+
+.divider {
+  color: #a1a1aa;
+  user-select: none;
+}
+
+@media (min-width: 768px) {
+  .sheet-header {
+    padding: 14px 32px;
+  }
+
+  .sheet-body {
+    padding: 36px 40px 30px;
+  }
+
+  .links {
+    padding: 18px 32px;
+  }
+}
